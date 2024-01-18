@@ -34,7 +34,10 @@ tic-tac-toe
  |_ views
 ```
 
-In the `src` folder we also have the `public` directory because Typescript compiler keeps the **sourceRoot** structured as it is, and because we need for certain scripts to be available for clients, we have to put them into this directory.
+In the `src` folder we also have the `public` directory because Typescript compiler keeps the **sourceRoot** structured as it is, and because we need for certain scripts to be available for clients, **we have** to put them into the `public` directory.
 
-
-
+## Other directories
+- <ins>tictactoe directory</ins> -
+Contains all scripts for the logic of the game (game mode enums, game grid checks)
+- <ins>utils</ins> -
+Contains all the utility needed (generating unique game id's, etc.)
