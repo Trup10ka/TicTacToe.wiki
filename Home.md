@@ -1,4 +1,7 @@
 # Welcome to the TicTacToe wiki!
+On this home page you can find a short description of the project and a table of contents.
+
+Both server and client side are written in TS.
 
 ## Table of contents
 - [Project structure]()
@@ -7,24 +10,29 @@
 - [Game Modes]()
 
 ## Short description
-Server side app is written in Typescript (JS) with usage of Node.js and it is a web game.
+Server side app is written in **Typescript** with usage of **[Node.js](https://nodejs.org/en)**.
+It uses **[Express.js](https://expressjs.com/)** as a framework for handling requests and responses.
+It also uses **[Socket.io](https://socket.io/)** for handling real-time communication between server and client.
+There are other few modules:
+- **[kleur](https://www.npmjs.com/package/uuid)** - for colored console logs
+- **[path](https://github.com/lukeed/kleur)** - for handling paths
+- **[readline](https://nodejs.org/api/readline.html)** - for handling console input
 
-Project contains three main pages:
+The Web game consists of 3 pages:
 - Lobby page
 - Create game page
 - Game grid page
 
-There is also a joining page (WIP; when trying to join to a random game)
+### Gameplay
+Firstly, player has an option to join a game with unique ID if he has one. 
+However, player also has a choice to join a random game based on whether the creator of that 
+session set up a password or not.
 
-Also the client side are written in Typescript
+Secondly, client can also create his own game as mentioned before, in which he can set up the following:
+- Game Mode (all of them are described in the [Game Modes]() section)
+- Whether random players can join or not (if password is set up, random players can't join)
+- Grid size (3x3, 5x5, 9x9)
+- Game name (optional, default is "Unnamed game")
+- Game password (optional)
 
-Player has an option to join a game with unique ID if he has one. He also has a choice to join a random game if the creator of that session allowed random people to join his session.
-
-On the other hand, client can also create his own game, in which as I mentioned few moments before he can set up several conditions:
-- Game Mode
-- Whether random players can join
-- Grid size
-- Game name
-- Game password
-
-Rules and Win conditions are defined in the README.md of this project.
+**Rules and Win conditions are defined in the README.md of this project.**
