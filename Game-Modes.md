@@ -12,7 +12,7 @@ The method is provided with a symbol ID number, which is enough to check whether
 The game mode interface is located in the `tictactoe` directory, in the `gamemode` subdirectory.
 
 ## Game Modes
-There are 3 game modes:
+There are 4 game modes:
 - **Classic**
 - **War**
 - **Jester** 
