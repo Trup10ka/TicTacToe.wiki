@@ -4,10 +4,10 @@ On this home page you can find a short description of the project and a table of
 Both server and client side are written in TS.
 
 ## Table of contents
-- [Project structure]()
-- [Server]()
-- [Client]()
-- [Game Modes]()
+- [Client](https://github.com/Trup10ka/TicTacToe/wiki/Client)
+- [Game Modes](https://github.com/Trup10ka/TicTacToe/wiki/Game-Modes)
+- [Project structure](https://github.com/Trup10ka/TicTacToe/wiki/Project-structure)
+- [Server](https://github.com/Trup10ka/TicTacToe/wiki/Server)
 
 ## Short description
 Server side app is written in **Typescript** with usage of **[Node.js](https://nodejs.org/en)**.
