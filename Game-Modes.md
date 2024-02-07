@@ -37,3 +37,6 @@ There are also some checks that are not game mode specific, which session does b
 
 1. **Checking whether it is the player's turn**
 2. **Checking whether the game session started or not**
+
+Session keeps track of the current player, and also the game state, so before the GameMode check is made, 
+session checks these two things and then lets the GameMode check the position.
