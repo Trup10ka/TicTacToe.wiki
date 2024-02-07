@@ -14,7 +14,6 @@ Server side app is written in **Typescript** with usage of **[Node.js](https://n
 It uses **[Express.js](https://expressjs.com/)** as a framework for handling requests and responses.
 It also uses **[Socket.io](https://socket.io/)** for handling real-time communication between server and client.
 There are other few modules:
-- **[kleur](https://www.npmjs.com/package/uuid)** - for colored console logs
 - **[path](https://github.com/lukeed/kleur)** - for handling paths
 - **[readline](https://nodejs.org/api/readline.html)** - for handling console input
 
