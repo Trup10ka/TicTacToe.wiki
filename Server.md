@@ -142,7 +142,7 @@ export function createSession(gameData: GameData) : Session
     return session
 }
 ```
-*This is an express app method for creating session*
+*This is app.ts method for creating session*
 
 GameData object has these crucial methods:
 ```Typescript
